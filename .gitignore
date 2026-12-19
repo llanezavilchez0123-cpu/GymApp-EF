@@ -1,0 +1,23 @@
+# Metadatos de macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Metadatos de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos personales de Xcode
+xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# Archivos de compilación
+build/
+DerivedData/
+
+# Configuración local de Swift Package Manager
+.swiftpm/
+
+# Evitar nuevas subidas de la configuración Firebase
+GoogleService-Info.plist
